@@ -6,6 +6,11 @@ keeps a journal that matches the broker to the cent.
 
 **[Live demos on the TradeTrack page →](https://gigisk.github.io/tradetrack-landing/#demo)** · **[Portfolio →](https://gigisk.github.io/)**
 
+https://github.com/user-attachments/assets/7bdd4d08-ae84-4faf-a478-406718e4876c
+
+<p align="center"><sub>▶ The 31-second tour, recorded on a demo-data copy of the app: made-up accounts and signals, the signal router
+and the drawdown lab. Firm names, balances, sizes and profit and loss are blurred.</sub></p>
+
 <p align="center">
   <img src="assets/router-demo.webp" alt="Signal router demo: nine made-up accounts, which ones took a buy signal, at what size, and why the others were skipped" width="860"/>
 </p>
